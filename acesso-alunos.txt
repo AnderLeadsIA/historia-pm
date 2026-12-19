@@ -5,18 +5,24 @@
 Olá! Para entrar no portal do curso, use:
 
   Endereço: https://historia-pm.vercel.app
-  Usuário: aluno
-  Senha: pmsp1931
+  Usuário: aluno01 (até aluno20)
+  Senha: pmsp202601 (ou a que o professor passou para sua turma)
 
 ----------------------------------------
-PROFESSOR — COMO TROCAR A SENHA
+REGRAS DE ACESSO
 ----------------------------------------
-1. Abra o arquivo index.html num editor de texto
-   (Bloco de Notas serve).
-2. Procure por:  USUARIOS = { "aluno": "pmsp1931" }
-3. Troque a senha entre as aspas. Exemplo:
-     USUARIOS = { "aluno": "novaSenha123" }
-4. Salve o arquivo e avise a turma da nova senha.
-5. Atualize este .txt com a senha nova antes de repassar.
+1. Cada aluno tem seu próprio usuário (aluno01 a aluno20).
+2. O acesso é individual e intransferível. Não compartilhe seu usuário e senha
+   com pessoas de fora da turma.
+3. Se o professor suspeitar que sua senha vazou, ele pode desabilitar apenas o
+   seu acesso sem afetar os demais alunos.
 
-Dica: troque a senha por turma/mês para controlar o acesso.
+----------------------------------------
+PROFESSOR — COMO GERENCIAR
+----------------------------------------
+1. Abra o arquivo index.html num editor de texto (Bloco de Notas serve).
+2. Procure por: const USUARIOS = { ... }
+3. Troque/adicionar usuários e senhas. Exemplo:
+     "aluno01": "minhaSenha123"
+4. Salve o arquivo e faça o novo deploy no GitHub/Vercel.
+5. Atualize este .txt com as senhas novas antes de repassar à turma.

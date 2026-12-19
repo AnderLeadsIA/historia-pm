@@ -80,7 +80,7 @@ footer{text-align:center;padding:20px;color:#777;font-size:12px}
 <section id="s-inicio">
   <div class="card">
     <h2>Bem-vindo(a) ao curso! 🎖️</h2>
-    <p>Todo o conteúdo deste portal foi montado <b>com base fiel na apostila “História da PM – Julho/2024” (73 páginas, 1º Ciclo)</b> do Prof. José Roberto dos Santos. As provas cobram perguntas <b>diretas e literais</b> da apostila — por isso cada aula traz os tópicos com datas, nomes e números exatos, e cada simulado mostra a fonte na apostila.</p>
+    <p>O material de estudo foi preparado <b>com base na apostila “História da PM – Julho/2024” (73 páginas, 1º Ciclo)</b> do Prof. José Roberto dos Santos. A apostila é a referência principal para estudar, interpretar os gabaritos e fundamentar recursos. Os comentários indicam a aula ou a página correspondente. Quando há divergência com outra fonte, ela aparece como observação histórica.</p>
     <p><span class="badge">COMO ESTUDAR</span><br>1️⃣ Leia uma aula por vez → 2️⃣ Faça o simulado da aula → 3️⃣ Faça o simuladão geral de 20 questões (modelo da prova real).</p>
     <button class="btn btn-ouro" onclick="aba('aulas',document.querySelectorAll('nav button')[1])">Começar pela Aula 1 e 2 →</button>
     <button class="btn btn-azul" onclick="aba('simulados',document.querySelectorAll('nav button')[2])">Ir aos Simulados</button>
@@ -124,9 +124,10 @@ footer{text-align:center;padding:20px;color:#777;font-size:12px}
 <!-- MATERIAIS -->
 <section id="s-materiais" class="hidden">
   <div class="card"><h2>📁 Links do Google Drive</h2>
-    <a class="btn btn-azul" id="drive1" href="https://drive.google.com/" target="_blank">📂 Pasta — Apostila e slides</a>
-    <a class="btn btn-azul" id="drive2" href="https://drive.google.com/" target="_blank">📂 Pasta — Provas e gabaritos</a>
-    <a class="btn btn-azul" id="drive3" href="https://drive.google.com/" target="_blank">📂 Pasta — Áudios / extras</a>
+    <a class="btn btn-azul" id="drive1" href="#" target="_blank" disabled>📂 Pasta — Apostila e slides</a>
+    <a class="btn btn-azul" id="drive2" href="#" target="_blank" disabled>📂 Pasta — Provas e gabaritos</a>
+    <a class="btn btn-azul" id="drive3" href="#" target="_blank" disabled>📂 Pasta — Áudios / extras</a>
+    <p class="fonte" style="color:#b42318;">⚠️ Materiais do Drive estarão disponíveis a partir de janeiro.</p>
   </div>
   <div class="card"><h2>⬇️ Baixar materiais</h2>
     <p>Arquivos que acompanham o portal (mesma pasta):</p>
@@ -142,13 +143,24 @@ footer{text-align:center;padding:20px;color:#777;font-size:12px}
 
 <script>
 /* ================= CONFIG — PROFESSOR EDITE AQUI =================
-   1) LOGIN: troque usuario/senha abaixo.
+   1) LOGIN: edite abaixo os 20 alunos (aluno01 a aluno20) e a senha da turma.
+      Se suspeitar que uma senha vazou, troque apenas a do aluno envolvido.
    2) DRIVE: troque os 3 links do Google Drive abaixo. */
-const USUARIOS = { "aluno": "pmsp1931" };  // ex: {"aluno01":"pmsp2024","aluno02":"pmsp2024"}
+const USUARIOS = {
+  // 20 alunos — turma de janeiro/2026. Cada aluno tem seu próprio usuário.
+  // Senha única para a turma; troque aqui se quiser senhas individuais por aluno.
+  "aluno01": "pmsp202601", "aluno02": "pmsp202601", "aluno03": "pmsp202601",
+  "aluno04": "pmsp202601", "aluno05": "pmsp202601", "aluno06": "pmsp202601",
+  "aluno07": "pmsp202601", "aluno08": "pmsp202601", "aluno09": "pmsp202601",
+  "aluno10": "pmsp202601", "aluno11": "pmsp202601", "aluno12": "pmsp202601",
+  "aluno13": "pmsp202601", "aluno14": "pmsp202601", "aluno15": "pmsp202601",
+  "aluno16": "pmsp202601", "aluno17": "pmsp202601", "aluno18": "pmsp202601",
+  "aluno19": "pmsp202601", "aluno20": "pmsp202601"
+};
 const DRIVE_LINKS = {
-  drive1: "https://drive.google.com/",  // pasta apostila
-  drive2: "https://drive.google.com/",  // pasta provas
-  drive3: "https://drive.google.com/"   // pasta extras
+  drive1: "#",  // pasta apostila — indisponível por enquanto
+  drive2: "#",  // pasta provas — indisponível por enquanto
+  drive3: "#"   // pasta extras — indisponível por enquanto
 };
 /* ================================================================ */
 document.getElementById('drive1').href = DRIVE_LINKS.drive1;
@@ -177,11 +189,11 @@ function aba(id,btn){
 const AULAS=[
 {t:"Aula 1 e 2 — Origens: do Ocidente ao 1º Império",d:"Polis, Roma, Hermandades, Peel, Família Real, Independência e PMs antes de 1831.",h:`
 <div class="topico"><b>Conceito de polícia:</b> vem de <b>“politéia” → “polis”</b> (cidade-Estado grega) = “encarregado de guardar a cidade”. <b>Platão</b>: eram os magistrados. <b>Aristóteles</b>: acrescenta o sentido de leis/regras da administração (próximo de Política). Atenas tinha ~<b>300 escravos</b> guardas urbanos.</div>
-<div class="topico"><b>Roma (Augusto, 27 a.C.–14 d.C.):</b> <b>coortes de vigilância</b> (segurança urbana das regiões do Império) + <b>Coortes Urbanas</b> + <b>Guarda Pretoriana</b>. Cargo de <b>Prefeito da cidade</b>; <b>vigiles</b> (patrulheiros) e <b>stationarii</b> (postos fixos).</div>
+<div class="topico"><b>Roma (Augusto, 27 a.C.–14 d.C.):</b> <b>vigiles</b> (vigilância noturna e combate a incêndios em Roma) + <b>Coortes Urbanas</b> + <b>Guarda Pretoriana</b>. Cargo de <b>Prefeito da cidade</b>; <b>vigiles</b> (patrulheiros) e <b>stationarii</b> (postos fixos).</div>
 <div class="topico"><b>Idade Média/Moderna:</b> ordem civil ao monarca, moral à Igreja; séc. XIV “polícia” = poder do Estado; depois = ciência de governar.</div>
 <div class="marco">⭐ <b>Modelo inspirador dos corpos modernos: as HERMADADES espanholas.</b> França: <b>Gendarmerie</b> (militarizada) e Polícia Urbana (séc. XVII). Inglaterra: <b>Polícia Metropolitana de Londres, outubro de 1829, por Sir Robert Peel</b>. Portugal: <b>Intendência Geral de Polícia da Corte e do Reino (1760)</b> → Guarda Real de Lisboa → <b>Intendência no Rio (1808)</b>, até 1831.</div>
 <div class="topico"><b>Família Real:</b> Bloqueio Continental (1807) → corte ao Rio em <b>1808</b> com ~<b>600 homens</b>. Decreto <b>13/05/1809</b>: Divisão Militar da <b>Guarda Real de Polícia da Corte</b> (cerne da PMERJ).</div>
-<div class="topico"><b>Independência:</b> 1815 Vice-Reino; 1820 Revolução Liberal Portuguesa (volta D. João VI); <b>7/09/1822</b> ruptura.</div>
+<div class="topico"><b>Independência:</b> 1815 Brasil elevado a reino e incorporado ao Reino Unido de Portugal, Brasil e Algarves; 1820 Revolução Liberal Portuguesa (volta D. João VI); <b>7/09/1822</b> ruptura.</div>
 <div class="topico"><b>1º Império (7/09/1822–7/04/1831):</b> Constituição <b>25/03/1824</b> (Poder Moderador); Exército estruturado em 1824 (Dia do Exército <b>19 de abril</b>, Batalha dos Guararapes 1648); PM Bahia <b>17/02/1825</b>, Pernambuco <b>11/06/1825</b>; reforma Peel <b>1829</b>. Conflitos: Independência (1822-23), Bahia (1821-23), <b>Confederação do Equador (1824)</b>, Cisplatina (1825-28), <b>Revolta dos Mercenários (1828 — cai no 1º Reinado!)</b>. Abdicação <b>7/04/1831</b>.</div>
 <div class="marco">⭐ <b>PMs anteriores a 1831:</b> <b>Minas Gerais 1775 (mais antiga do país)</b> → RJ 1809 → Pará 1818 → Bahia e Pernambuco 1825 → <b>SP 1831</b>.</div>`},
 {t:"Aula 3 e 4 — Regência, Guarda Nacional e criação da PMESP",d:"Feijó, Guarda Nacional, 15/12/1831, brasão, 19 estrelas, Farrapos e Palmas.",h:`
@@ -203,25 +215,25 @@ const AULAS=[
 <div class="marco">⭐ <b>MARCO 6 — Revolta da Armada + Federalista (1893-94):</b> Gumercindo Saraiva (RS) detido na <b>Lapa (PR)</b>; <b>Custódio de Mello</b> revolta-se; <b>Bernardino de Campos</b> convoca a Força Pública + <b>Batalhões Patrióticos (desde 15/03)</b>; Santos, Itararé, 2ª Brigada Gen. Ewerton. Comando em Santos 5–16/10.</div>
 <div class="topico"><b>MARCO 7 — Questão dos Protocolos:</b> cobrança de <b>verbas emprestadas ao governo na Federalista</b> envolvendo italianos.</div>
 <div class="marco">⭐ <b>MARCO 8 — Canudos (sertão da Bahia):</b> Unidade <b>“Tobias de Aguiar” escolta comboios</b> contra emboscadas do Conselheiro → escolhida para a <b>vanguarda do ataque</b>; eixo Salvador–Queimadas–Monte Santo (23/08)–Canudos; luta até <b>6/10</b>.</div>
-<div class="topico"><b>Revolta da Vacina (RJ, 5/11/1904, “quebra-lampiões”):</b> contra <b>vacina obrigatória da varíola (Lei 31/10/1904, Oswaldo Cruz)</b> + reformas urbanas; invasão de casas.</div>
+<div class="topico"><b>Revolta da Vacina (RJ, novembro de 1904):</b> contra <b>vacina obrigatória da varíola (Lei 31/10/1904, Oswaldo Cruz)</b> no contexto das reformas urbanas. A Liga contra a Vacinação Obrigatória foi fundada em 5/11. A apostila (p. 23) usa 5/11 como data da Revolta da Vacina. Observação histórica: a Fiocruz distingue a fundação da Liga em 5/11 do início dos confrontos em 10/11.</div>
 <div class="marco">⭐ <b>“Dois de Ouro”:</b> apelido dado pela <b>imprensa de Curitiba (PR)</b> ao <b>2º Batalhão de Infantaria</b> na Revolta Federalista — <b>1ª tropa legalista a entrar em Curitiba (1º/05/1894)</b>; combateu em <b>Paranaguá, Lages, Lapa, União da Vitória e Porto Amazonas</b> (libertação + gentileza com a população).</div>
 <div class="topico"><b>Sertão:</b> <b>Seção de Capturas — “Tenente Galinha” = Ten. João Antonio de Oliveira</b>. <b>Polícia Civil criada em 1841</b>. <b>Caixa Beneficente</b> (socorro a famílias).</div>
 <div class="marco">⭐ <b>1ª Missão Francesa (21/03/1906–1914, sai pela WWI):</b> instrução para <b>defesa territorial</b>; escolas de <b>soldados, cavalaria, alfabetização, sargentos, CIM e formação acadêmica</b>; <b>boxe savate, esgrima</b>; “Tragédia do Quartel da Luz”. Base do <b>Resgate e Rádio-patrulhamento Aéreo</b> futuros.</div>`},
 {t:"Aula 9 e 10 — Chibata a 1928",d:"Chibata, Aviação 1913, Greve 1917, 2ª Missão, 1924, Guarda Civil e Jahú.",h:`
 <div class="marco">⭐ <b>MARCO 9 — Revolta da Chibata (1910, marinheiro João Cândido):</b> motim naval contra <b>castigos físicos</b>; anistia e depois dispensa dos envolvidos; batalhão paulista cumpre missão e regressa.</div>
-<div class="topico"><b>Aviação:</b> 1912 cães + pombal; <b>Escola de Aviação criada por lei em 1913</b>; atua em 1924 e 1930; <b>extinta após 1930 (vai ao Exército)</b>; remanescente origina em <b>1984 o Rádio-patrulhamento Aéreo</b>.</div>
+<div class="topico"><b>Aviação:</b> 1912 cães + pombal; <b>Escola de Aviação criada por lei em 1913</b>; <b>Esquadrilha organizada em 1919</b>, segundo a revista da PMESP, com atuação em 1924 e 1930; <b>extinta após 1930 (vai ao Exército)</b>; remanescente origina em <b>1984 o Rádio-patrulhamento Aéreo</b>.</div>
 <div class="topico"><b>MARCO 10 — Greve operária de 1917:</b> indenizações, salários, <b>crianças como adultos + trabalho de mulheres</b>. <b>WWI + Gripe Espanhola</b>.</div>
 <div class="topico"><b>2ª Missão Francesa (1919, Gen. Antoine):</b> curso de aperfeiçoamento de oficiais, <b>automobilismo, alfabetização, radiotelegrafia</b>; slogan <b>“Do valor dos quadros depende o valor da tropa”</b>. <b>Tenentismo</b> (contra oligarquia; 1922-27 → 1930).</div>
 <div class="marco">⭐ <b>MARCO 11 — 5/07/1922: 18 do Forte de Copacabana + Sedição de Mato Grosso.</b> <b>MARCO 12 — Revolução de 1924 (SP, Major Miguel Costa):</b> ~<b>1.330 homens</b>; ocupam 1º BI e outros; <b>3º, 4º, 5º BIs + Guardas Cívicas legalistas</b>; combates no centro; saída pela <b>Estação da Luz</b>; retorno legalista em <b>31/07/1924</b>. Consequência: <b>Coluna Miguel Costa–Prestes</b>.</div>
 <div class="topico"><b>Cruz Azul; Criação da Guarda Civil; MARCO 13 — Goiás/campanhas do Nordeste em 1926; Voo do Jahú; Regulamento Policial de 28.</b></div>`},
 {t:"Aula 11 e 12 — Era Vargas",d:"1930, 1932 (MMDC), 1934/37, extremismos e FEB.",h:`
 <div class="marco">⭐ <b>MARCO 14 — Revolução de 1930:</b> Oswaldo Aranha organiza em <b>Porto Alegre</b>; queda de <b>Washington Luís (24/10)</b>; Vargas assume; voto feminino em 1934. Heróis da Força: <b>Cel. Pedro Arbues (61 anos, voluntário)</b>, <b>Ten.-Cel. Edgard Armond</b>, Miguel Costa adere. Consequência federal: <b>controle bélico, Secretaria de Segurança, nome muda para FORÇA POLICIAL</b>; radiopatrulha (1935).</div>
-<div class="marco">⭐ <b>MARCO 15 — Revolução Constitucionalista (9/07/1932):</b> sigla <b>MMDC = iniciais de 4 paulistas mortos em 23/05/1932 na Praça da República (Martins, Miragaia e Camargo no local; Dráusio, 14 anos, no dia seguinte)</b>; <b>Alvarenga, ferido no mesmo confronto, morre 81 dias depois (5º morto)</b>; em <b>2002 o Instituto de Sorocaba homenageia 100 heróis com a medalha MMDCA (acrescenta o “A” de Alvarenga)</b>. Comando: <b>Marcondes Salgado, Moya, Fonseca</b>; logística total paulista; <b>Guarda Civil (3.141 + voluntários, Cap. Kauffman)</b>; Força ~8.200; últimos combates <b>Porto Esperança/Itapeva</b> → <b>Constituição de 1934</b>. Geração <b>Gen. Freitas Almeida</b>.</div>
+<div class="marco">⭐ <b>MARCO 15 — Revolução Constitucionalista (9/07/1932):</b> sigla <b>MMDC = iniciais de Martins, Miragaia, Dráusio e Camargo, vítimas do confronto de 23/05/1932 (Dráusio morreu em 28/05, aos 14 anos)</b>; <b>Alvarenga, ferido no mesmo confronto, morre em 12/08/1932</b>; em <b>2002 o Instituto de Sorocaba homenageia 100 heróis com a medalha MMDCA (acrescenta o “A” de Alvarenga)</b>. Comando: <b>Marcondes Salgado, Moya, Fonseca</b>; logística total paulista; <b>Guarda Civil (3.141 + voluntários, Cap. Kauffman)</b>; Força ~8.200; últimos combates <b>Porto Esperança/Itapeva</b> → <b>Constituição de 1934</b>. Geração <b>Gen. Freitas Almeida</b>.</div>
 <div class="topico"><b>Constituições 1934 e 1937 (Estado Novo)</b>. <b>MARCO 16 — Extremismos: 1935 comunistas, 1938 integralistas</b> (debelados pela Força + Guarda Civil). <b>MARCO 17 — WWII:</b> <b>79 guardas civis na FEB/Itália</b> (7º BV, pelotão). <b>Três generais da Força Pública</b> (entre eles Miguel Costa e Marcondes Salgado).</div>`},
 {t:"Aula 13 e 14 — Democracia (1946-1964)",d:"1946/47, especializadas, rodoviária, feminina 1955 e hinos.",h:`
 <div class="topico"><b>Constituição de 1946</b> (pós–Estado Novo; medo de “exército estadual” pós-1932) e <b>Paulista de 1947</b>: volta o nome <b>FORÇA PÚBLICA</b>; Guarda Civil cresce.</div>
 <div class="topico"><b>Especializadas:</b> <b>Polícia Rodoviária (Cel. Pina de Figueiredo; ex-guardas do DER; Corpo de Polícia Rodoviária)</b>; <b>CPChq</b> (foragidos, zona rural); <b>Presídio Militar Romão Gomes (1949)</b>; <b>Canil (1950, cães da Argentina; precedente: belgas na Guarda Cívica em 1912)</b>; policiamento <b>ambiental/florestal</b>; “salto na Amazônia” (missão de saúde/disciplina no interior).</div>
-<div class="marco">⭐ <b>Policiamento Feminino:</b> tese <b>“Polícia Feminina” da Dra. Hilda Macedo</b> → <b>Decreto 24.548/55: Corpo de Policiamento Especial Feminino na Guarda Civil — primeiro das Américas</b>; <b>1970 integram o BPFem</b>; <b>2011 unificação dos quadros masculino/feminino</b> (ascensão igual).</div>
+<div class="marco">⭐ <b>Policiamento Feminino:</b> tese <b>“Polícia Feminina” da Dra. Hilda Macedo</b> → <b>Decreto 24.548/55: Corpo de Policiamento Especial Feminino na Guarda Civil — pioneiro no Brasil</b>; <b>1970 integram o BPFem</b>; <b>2011 integração das policiais aos quadros gerais de oficiais e praças</b> (LC nº 1.142/2011).</div>
 <div class="topico"><b>Corregedoria; Congresso das PMs;</b> missões lembradas: <b>Campos das Palmas e Canudos (escolta/vanguarda)</b>.</div>
 <div class="marco">⭐ <b>CANÇÃO DA PMESP:</b> sem hino próprio, a tropa cantava canções do Exército/populares (até na <b>Retirada da Laguna</b>). <b>1950: Ten. Elêusis Dias Peixoto cria a “Canção do Batalhão de Guardas”</b>; <b>Hino da Escola de Oficiais oficializado em 04/1957</b>. Em <b>1964 o Cmt-Geral Gen. João Franco Pontes obtém a letra do poeta Guilherme de Almeida, musicada pelo Major Maestro PM Alcides Giacomo Degobbi</b> → <b>“Canção da Força Pública” estreia no pátio da Academia do Barro Branco em 15/12/1964</b>.</div>`},
 {t:"Aula 15 e 16 — Regime Militar e redemocratização",d:"1964, unificação 1970, Joelma, 1988, GATE/COPOM e Covid.",h:`
@@ -243,18 +255,18 @@ function abrirAula(i){
 }
 
 /* ================= SIMULADOS =================
-   Q = enunciado | ALT = 5 alternativas | G = índice correta | F = fonte na apostila */
+   Q = enunciado | ALT = 5 alternativas | G = índice correta | F = referência à apostila e eventual observação histórica */
 const SIMS=[
 {id:1,nome:"Simuladão Geral — 20 questões (modelo da prova real)",tempo:"30 min",qs:[
-{q:"Qual foi o principal modelo inspirador para a criação dos corpos policiais modernos?",a:["A Polícia Metropolitana de Londres.","A Gendarmerie Francesa.","As Hermandades Espanholas.","A Guarda Pretoriana Romana.","A Intendência Geral de Polícia de Lisboa."],g:2,f:"Aula 1-2: Hermandades (Espanha)."},
-{q:"Qual a principal função das 'coortes de vigilância' instituídas em Roma?",a:["Supervisionar as leis e regras das cidades romanas.","Manter a segurança urbana nas regiões do Império Romano.","Defender o Império contra invasões externas.","Garantir a ordem religiosa.","Administrar os postos fixos."],g:1,f:"Aula 1-2: coortes de vigilância (Augusto)."},
+{q:"Qual foi o primeiro modelo inspirador dos corpos policiais modernos segundo a apostila?",a:["A Polícia Metropolitana de Londres.","A Gendarmerie Francesa.","As Hermandades Espanholas.","A Guarda Pretoriana Romana.","A Intendência Geral de Polícia de Lisboa."],g:2,f:"Apostila, p. 5: Hermandades espanholas."},
+{q:"Que tarefas os vigiles desempenhavam na cidade de Roma?",a:["Supervisionar as leis e regras das cidades romanas.","Fazer a vigilância noturna e combater incêndios na cidade.","Defender o Império contra invasões externas.","Garantir a ordem religiosa.","Administrar os postos fixos."],g:1,f:"Apostila, p. 4: vigilância urbana na Roma antiga. Observação histórica: o Oxford Classical Dictionary situa a atuação dos vigiles nos distritos da cidade de Roma."},
 {q:"Quem foi responsável pela criação das instituições que deram origem às PMs provinciais?",a:["José da Costa Carvalho.","João Bráulio Muniz.","Francisco de Lima e Silva.","Padre Diogo Antônio Feijó.","Brigadeiro Rafael Tobias de Aguiar."],g:3,f:"Aula 3-4: Feijó, Ministro da Justiça 1831."},
 {q:"O que a Revolução Farroupilha (1835-1845) representou para a Guarda de SP?",a:["A Guarda foi criada para defender SP.","54 guardas enviados ao Sul, atuaram no combate.","A formação da primeira divisão da PMESP.","A extinção da Guarda pelo custo.","A Guarda atuou só na logística."],g:1,f:"Aula 3-4: Marco 2 — 54 guardas artilheiros."},
 {q:"Qual evento marcou o início do Segundo Reinado?",a:["Proclamação da República.","Lei do Ventre Livre.","Golpe da Maioridade.","Lei Áurea.","Abolição da escravatura."],g:2,f:"Aula 5-6: 23/07/1840."},
 {q:"Na Revolução Liberal de 1842, qual cidade paulista concentrou os revoltosos?",a:["Campinas.","São Paulo.","Sorocaba.","Santos.","Pirajuçara."],g:2,f:"Aula 5-6: Sorocaba, 17/05/1842."},
-{q:"O que foi a Revolta da Vacina e sua principal causa?",a:["Apoio à vacinação por surto de peste.","Protesto contra reformas urbanas e vacina obrigatória da varíola.","Movimento pelo fim da República.","Revolta de militares.","Conflito trabalhista da saúde."],g:1,f:"Aula 7-8: RJ 5/11/1904."},
+{q:"O que foi a Revolta da Vacina e sua principal causa?",a:["Apoio à vacinação por surto de peste.","Protesto contra reformas urbanas e vacina obrigatória da varíola.","Movimento pelo fim da República.","Revolta de militares.","Conflito trabalhista da saúde."],g:1,f:"Apostila, p. 23: manifestação popular contra a vacinação obrigatória da varíola. Observação histórica: também houve um levante militar no mesmo contexto."},
 {q:"Qual foi a principal causa da Revolta da Chibata?",a:["Salários dos marinheiros.","Proibição do candomblé.","Disputa política.","Vacina obrigatória.","Castigos físicos aos marinheiros."],g:4,f:"Aula 9-10: João Cândido, 1910."},
-{q:"Ano de criação da Esquadrilha de Aviação da PMESP?",a:["1831.","1912.","1913.","1934.","1964."],g:2,f:"Aula 9-10: Escola de Aviação, 1913."},
+{q:"Em que ano a Lei nº 1.395-A criou a Escola de Aviação da Força Pública paulista?",a:["1831.","1912.","1913.","1934.","1964."],g:2,f:"Apostila, p. 28: marco inicial da aviação da Força Pública em 1913. Observação histórica: a lei de 1913 criou a Escola, e a revista da PMESP situa a organização da Esquadrilha em 1919."},
 {q:"Que evento marcou o início da Era Vargas?",a:["Proclamação da República.","Revolução de 1930.","Segunda Guerra.","Abolição.","Guerra do Paraguai."],g:1,f:"Aula 11-12: queda de Washington Luís."},
 {q:"A Seção de Capturas tinha como maior expoente o 'Tenente Galinha'. Nome verdadeiro?",a:["Tenente João Antonio de Oliveira.","Tenente Augusto José de Mello.","Tenente Ernanido Amaral Peixoto.","Tenente Joaquim Antão Fernandes.","Tenente José Severino Dias."],g:0,f:"Aula 7-8: Seção de Capturas."},
 {q:"Conflito ocorrido durante o Primeiro Reinado?",a:["Revolta da Armada.","Revolta da Vacina.","Revolta da Chibata.","Revolta dos Mercenários.","Revolta dos Malês."],g:3,f:"Aula 1-2: Mercenários, 1828."},
@@ -263,8 +275,8 @@ const SIMS=[
 {q:"Em 1829, a modernização da polícia de Londres foi promovida por:",a:["Sir Robert Peel.","Dom João IV.","Ten.-Cel. Raoul Negrel.","Ten.-Cel. Paoul Ballagny.","Dr. Oswaldo Cruz."],g:0,f:"Aula 1-2: Peel, out/1829."},
 {q:"O Brasão da PMESP tem bordadura vermelha com quantas estrelas (marcos)?",a:["21.","19.","17.","23.","18."],g:1,f:"Aula 3-4: 19 estrelas de 5 pontas."},
 {q:"Papel do Ten.-Cel. Amorim Bezerra nos levantes de 1842?",a:["Liderou a Coluna Libertadora.","Incorporou a cavalaria aos liberais.","Relatou vitória a Caxias em Sorocaba.","Liderou legalistas em Santa Luzia (MG).","Derrotou os revoltosos de Boaventura do Amaral em Venda Grande."],g:4,f:"Aula 5-6: 7/06/1842."},
-{q:"Sobre a sigla MMDC e a Revolução de 1932, é correto afirmar:",a:["A sigla MMDC foi formada pelas iniciais de quatro paulistas (Martins, Miragaia, Dráusio e Camargo) mortos em 23/05/1932 na Praça da República.","A sigla MMDC incluía desde a origem o 'A' de Alvarenga, morto no próprio dia 23/05/1932.","Dráusio, de 14 anos, foi o único a sobreviver ao confronto da Praça da República.","Em 2002 o Instituto de Sorocaba homenageou só os 4 nomes originais da sigla.","Alvarenga morreu no local do confronto, junto com Martins, Miragaia e Camargo."],g:0,f:"Aula 11-12: MMDC = 4 mortos em 23/05/1932; Alvarenga (5º) morre 81 dias depois; MMDCA (2002)."},
-{q:"Sobre o Corpo de Policiamento Feminino, assinale a correta:",a:["Criado em 1955 na Guarda Civil, sem cargo, só administrativo.","Dra. Hilda Macedo foi fundamental; primeira polícia feminina das Américas.","BPFem só cuidava da mulher, sem menores.","Mulheres em 1970 sem ostensivo.","Em 2011 unificaram-se os quadros masculino e feminino, com ascensão igual."],g:4,f:"Aula 13-14: Dec. 24.548/55; 2011."},
+{q:"Sobre a sigla MMDC e a Revolução de 1932, é correto afirmar:",a:["A sigla MMDC foi formada pelas iniciais de Martins, Miragaia, Dráusio e Camargo, vítimas do confronto de 23/05/1932 na Praça da República.","A sigla MMDC incluía desde a origem o 'A' de Alvarenga, morto no próprio dia 23/05/1932.","Dráusio, de 14 anos, foi o único a sobreviver ao confronto da Praça da República.","Em 2002 o Instituto de Sorocaba homenageou só os 4 nomes originais da sigla.","Alvarenga morreu no local do confronto, junto com Martins, Miragaia e Camargo."],g:0,f:"Aula 11-12: MMDC = Martins, Miragaia, Dráusio e Camargo. Alvarenga morreu em 12/08/1932 e foi homenageado posteriormente pela sigla MMDCA."},
+{q:"O que a Lei Complementar paulista nº 1.142/2011 determinou para os quadros femininos da PMESP?",a:["Criou a Guarda Civil de São Paulo.","Criou o Corpo de Policiamento Especial Feminino.","Transferiu as policiais militares para a Polícia Civil.","Instituiu o primeiro Batalhão de Policiamento Feminino.","Extinguiu os quadros femininos específicos e integrou as policiais aos quadros gerais de oficiais e praças."],g:4,f:"Aula 13-14: unificação dos quadros em 2011. A LC nº 1.142/2011, arts. 1º e 2º, detalha a integração."},
 {q:"A Revolução de 1924 iniciou-se em SP liderada por qual oficial da Força Pública?",a:["Major Nataniel Prado.","General Isidoro Dias Lopes.","Capitão Hermes da Fonseca.","Major Miguel Costa.","Tenente João Negrão."],g:3,f:"Aula 9-10: Marco 12."}
 ]},
 {id:2,nome:"Aula 1 e 2 — Origens",tempo:"10 min",qs:[
@@ -274,7 +286,7 @@ const SIMS=[
 {q:"A Guarda Real de Polícia da Corte (cerne da PMERJ) foi regulamentada em:",a:["13/05/1809.","15/12/1831.","22/10/1831.","18/08/1831.","7/04/1857."],g:0,f:"Aula 1-2: decreto 1809."},
 {q:"A PM mais antiga do país é a de Minas Gerais, criada em:",a:["1809.","1818.","1825.","1775.","1831."],g:3,f:"Aula 1-2: MG 1775."},
 {q:"A Intendência Geral de Polícia da Corte e do Reino foi criada em Portugal em:",a:["1760.","1808.","1809.","1829.","1831."],g:0,f:"Aula 1-2: modelo francês; base da Guarda Real de Lisboa e da Intendência no Rio."},
-{q:"Em 1815 o Brasil foi elevado a:",a:["Vice-Reino de Portugal, Brasil e Algarves, nas mesmas condições da Metrópole.","Império independente.","República federativa.","Província ultramarina.","Regência Trina."],g:0,f:"Aula 1-2: Rev. Liberal de 1820 provoca a volta de D. João VI."},
+{q:"Em 1815 o Brasil foi elevado a:",a:["Reino, passando a integrar o Reino Unido de Portugal, Brasil e Algarves.","Império independente.","República federativa.","Província ultramarina.","Regência Trina."],g:0,f:"Carta de Lei de 16/12/1815: o Brasil foi elevado à categoria de reino."},
 {q:"Sobre a Constituição de 1824 é correto afirmar:",a:["Instituiu o Poder Moderador do Imperador, e as polícias ficaram fora do texto constitucional.","Criou as Guardas Municipais Permanentes.","Extinguiu o Poder Moderador.","Subordinou as polícias ao Exército.","Foi outorgada em 1831."],g:0,f:"Aula 1-2: regime Monárquico Constitucional; Pedro I liberal no discurso, conservador na prática."},
 {q:"Assinale um conflito do período do Primeiro Reinado:",a:["Confederação do Equador (1824).","Revolta da Armada.","Revolta da Vacina.","Guerra do Paraguai.","Revolução de 1930."],g:0,f:"Aula 1-2: Independência, Bahia, Equador, Cisplatina (1825-28), Mercenários (1828)."},
 {q:"Com a abdicação de D. Pedro I em 7/04/1831:",a:["D. Pedro II tinha 5 anos e instaurou-se a Regência (até 1840).","Proclamou-se a República.","Criou-se a Guarda Nacional.","Extinguiu-se o Exército.","Iniciou-se o 2º Reinado."],g:0,f:"Aula 1-2: a Constituição de 1824 mandava aguardar a maioridade."}
@@ -319,7 +331,7 @@ const SIMS=[
 {q:"A Revolta da Chibata (1910) foi liderada pelo marinheiro:",a:["João Cândido.","Miguel Costa.","Caxias.","Tobias de Aguiar.","Feijó."],g:0,f:"Aula 9-10: contra castigos físicos."},
 {q:"A Greve Operária de 1917 reivindicava, entre outros:",a:["Fim da República.","Regulamentação do trabalho de mulheres e crianças.","Criação da PM.","Voto feminino.","Abolição."],g:1,f:"Aula 9-10: Marco 10."},
 {q:"Os '18 do Forte' ocorreram em:",a:["1917.","1922 (5/07).","1924.","1926.","1930."],g:1,f:"Aula 9-10: Marco 11."},
-{q:"A Revolução de 1924 em SP foi chefiada por:",a:["Isidoro Dias Lopes.","Miguel Costa.","Caxias.","Feijó.","Vargas."],g:1,f:"Aula 9-10: ~1.330 homens."},
+{q:"Qual oficial da Força Pública paulista chefiou a Revolução de 1924 ao lado do general do Exército Isidoro Dias Lopes?",a:["Isidoro Dias Lopes.","Miguel Costa.","Caxias.","Feijó.","Vargas."],g:1,f:"Aula 9-10: Miguel Costa era major da Força Pública."},
 {q:"O Voo do Jahú e o Regulamento Policial de 28 pertencem ao contexto da aula:",a:["1 e 2.","3 e 4.","5 e 6.","9 e 10.","15 e 16."],g:3,f:"Aula 9-10: Marco 13."},
 {q:"O Tenentismo reivindicava, em linhas gerais:",a:["Maior centralização, leis e tributos uniformes e voto secreto, contra a oligarquia.","Volta da Monarquia.","Fim do voto.","Anexação do Uruguai.","Extinção das PMs."],g:0,f:"Aula 9-10: cartas falsas do Correio da Manhã (1921); 18 do Forte; 2º 5 de Julho."},
 {q:"A Coluna Miguel Costa–Prestes percorreu:",a:["25 mil km pelo interior em 2,5 anos, até a Bolívia (fev/1927), sem cumprir o objetivo.","Só a capital paulista.","Só o litoral.","A Europa.","Apenas Goiás."],g:0,f:"Aula 9-10: Cavaleiro da Esperança; guerra psicológica de Cabanas."},
@@ -329,7 +341,7 @@ const SIMS=[
 ]},
 {id:7,nome:"Aula 11 e 12 — Era Vargas",tempo:"10 min",qs:[
 {q:"A Revolução de 1930 depôs o presidente:",a:["Venceslau Brás.","Washington Luís.","Getúlio Vargas.","Júlio Prestes.","Bernardino de Campos."],g:1,f:"Aula 11-12: 24/10."},
-{q:"Sobre a medalha MMDCA, criada em 2002 pelo Instituto Histórico, Geográfico e Genealógico de Sorocaba, é correto afirmar:",a:["Homenageou 100 heróis e adiciona o 'A' de Alvarenga, o 5º paulista morto em 23/05/1932.","Homenageou só os 4 nomes originais da sigla MMDC.","Foi criada em 1932, durante a Revolução.","Substituiu a sigla MMDC por MMDCA nos documentos oficiais.","Homenageou apenas descendentes de Martins, Miragaia, Dráusio e Camargo."],g:0,f:"Aula 11-12: 70 anos da Revolução; medalha MMDCA."},
+{q:"Sobre a medalha MMDCA, criada em 2002 pelo Instituto Histórico, Geográfico e Genealógico de Sorocaba, é correto afirmar:",a:["Homenageou 100 heróis e adiciona o 'A' de Alvarenga, ferido em 23/05/1932 e falecido em 12/08/1932.","Homenageou só os 4 nomes originais da sigla MMDC.","Foi criada em 1932, durante a Revolução.","Substituiu a sigla MMDC por MMDCA nos documentos oficiais.","Homenageou apenas descendentes de Martins, Miragaia, Dráusio e Camargo."],g:0,f:"Aula 11-12: 70 anos da Revolução; medalha MMDCA."},
 {q:"Após 1930 a Instituição passa a se chamar:",a:["Guarda Municipal.","Corpo Policial.","Força Policial.","Guarda Civil.","Polícia Militar."],g:2,f:"Aula 11-12: apagar memória paulista."},
 {q:"Os movimentos extremistas combatidos foram em:",a:["1917 e 1922.","1924 e 1926.","1935 (comunistas) e 1938 (integralistas).","1946 e 1947.","1964 e 1970."],g:2,f:"Aula 11-12: Marco 16."},
 {q:"Na WWII, quantos guardas civis foram à Itália (FEB)?",a:["19.","54.","79.","130.","273."],g:2,f:"Aula 11-12: Marco 17."},
@@ -379,11 +391,11 @@ const SIMS=[
 {q:"A 2ª Missão Francesa iniciou-se em 1919 com o retorno ao Brasil do:",a:["General Ewerton.","General Antoine.","Sir Robert Peel.","Coronel Arbues.","Major Miguel Costa."],g:1,f:"Aula 9-10: continuidade da 1ª Missão."},
 {q:"O slogan adotado pela 2ª Missão Francesa foi:",a:["Ordem e Progresso.","Lealdade e Constância.","Do valor dos quadros depende o valor da tropa.","Tudo pela Pátria.","Servir e Proteger."],g:2,f:"Aula 9-10: foco na técnica profissional."},
 {q:"Na Revolução de 1930, apresentou-se como voluntário à Força Pública já aos 61 anos:",a:["Coronel Pedro Arbues.","Ten.-Cel. Edgard Armond.","Miguel Costa.","Coronel Marcondes Salgado.","Oswaldo Aranha."],g:0,f:"Aula 11-12: veterano da Federalista e de Canudos."},
-{q:"Sobre a sigla MMDC, é correto afirmar:",a:["Corresponde às iniciais de 4 paulistas mortos em 23/05/1932 na Praça da República.","Corresponde às iniciais de 5 paulistas, incluindo Alvarenga desde a origem.","O 'D' representa o Instituto de Sorocaba.","Foi criada em 2002, nos 70 anos da Revolução.","Substituiu a sigla MMDCA após a Constituição de 1934."],g:0,f:"Aula 11-12: Martins, Miragaia, Dráusio e Camargo."},
+{q:"Sobre a sigla MMDC, é correto afirmar:",a:["Corresponde às iniciais de Martins, Miragaia, Dráusio e Camargo, vítimas do confronto de 23/05/1932. Alvarenga é o 5º nome, acrescido depois na medalha MMDCA.","Corresponde às iniciais de 5 paulistas, incluindo Alvarenga desde a origem.","O 'D' representa o Instituto de Sorocaba.","Foi criada em 2002, nos 70 anos da Revolução.","Substituiu a sigla MMDCA após a Constituição de 1934."],g:0,f:"Aula 11-12: Martins, Miragaia, Dráusio e Camargo; Orlando Oliveira Alvarenga (MMDCA, 2002)."},
 {q:"A Constituição Paulista que devolveu à Instituição o nome Força Pública é de:",a:["1934.","1937.","1946.","1947.","1967."],g:3,f:"Aula 13-14: pós–Estado Novo."},
 {q:"Antes da criação do Corpo de Polícia Rodoviária, o policiamento das rodovias era exercido pelos:",a:["Guardas Rodoviários do DER, que eram civis.","Batalhões de Infantaria.","Corpo de Bombeiros.","Batalhões Patrióticos.","Tropas de Linha."],g:0,f:"Aula 13-14: Cel. Pina de Figueiredo."},
 {q:"A IGPM (Inspetoria Geral das Polícias Militares) foi criada no contexto:",a:["Da 1ª República.","Da Era Vargas.","Do Regime Militar.","Da Redemocratização.","Do 2º Império."],g:2,f:"Aula 15-16: controle sobre as PMs."},
-{q:"A IGPM (Inspetoria Geral das Polícias Militares) foi criada no contexto:",a:["Da 1ª República.","Da Era Vargas.","Do Regime Militar.","Da Redemocratização.","Do 2º Império."],g:2,f:"Aula 15-16: controle sobre as PMs."}
+{q:"Quais instituições foram unificadas em 1970 para formar a PMESP?",a:["Guarda Nacional e Polícia Civil.","Força Pública e Polícia Federal.","Força Pública e Guarda Civil de São Paulo.","Guarda Civil e Polícia Rodoviária Federal.","Guarda Nacional e Exército."],g:2,f:"Aula 15-16: unificação da Força Pública com a Guarda Civil em 1970."}
 ]},
 {id:11,nome:"Simulado Geral 3 — 20 questões mistas (todas as aulas)",tempo:"30 min",qs:[
 {q:"Com a vinda da Família Real em 1808, o efetivo trazido para a segurança da Corte foi de cerca de:",a:["130 homens.","273 homens.","300 escravos.","600 homens.","3.940 homens."],g:3,f:"Aula 1-2: quartel-general no Rio."},
@@ -401,17 +413,17 @@ const SIMS=[
 {q:"O emprego de cães no policiamento urbano teve início em:",a:["1906.","1912.","1913.","1919.","1924."],g:1,f:"Aula 9-10: também criado um pombal."},
 {q:"Após a Revolução de 1930, a Esquadrilha de Aviação foi:",a:["Ampliada.","Extinta, indo compor o Exército (o remanescente originou o Rádio-patrulhamento Aéreo em 1984).","Transferida à Marinha.","Vendida.","Municipalizada."],g:1,f:"Aula 9-10: atuara em 1924 e 1930."},
 {q:"Os últimos combates da Revolução Constitucionalista ocorreram em:",a:["Lapa e Itararé.","Porto Esperança e Itapeva.","Sorocaba e Campinas.","Santos e Lapa.","Santa Luzia e Venda Grande."],g:1,f:"Aula 11-12: rumo à Constituição de 1934."},
-{q:"Em 2002, nos 70 anos da Revolução, o Instituto Histórico, Geográfico e Genealógico de Sorocaba homenageou 100 heróis com a medalha MMDCA. Sobre ela, é correto afirmar:",a:["Adiciona a inicial de Alvarenga, o 5º paulista morto no confronto de 23/05/1932.","Homenageou apenas os 4 nomes originais da sigla MMDC.","Foi criada em 1932, durante a Revolução Constitucionalista.","Substituiu a sigla MMDC nos documentos oficiais.","Homenageou só descendentes diretos dos 4 mortos na Praça da República."],g:0,f:"Aula 11-12: 100 heróis, descendentes ou personalidades ilustres."},
+{q:"Em 2002, nos 70 anos da Revolução, o Instituto Histórico, Geográfico e Genealógico de Sorocaba homenageou 100 heróis com a medalha MMDCA. Sobre ela, é correto afirmar:",a:["Adiciona a inicial de Alvarenga, ferido no confronto de 23/05/1932 e falecido em 12/08/1932.","Homenageou apenas os 4 nomes originais da sigla MMDC.","Foi criada em 1932, durante a Revolução Constitucionalista.","Substituiu a sigla MMDC nos documentos oficiais.","Homenageou só descendentes diretos dos 4 mortos na Praça da República."],g:0,f:"Aula 11-12: 100 heróis, descendentes ou personalidades ilustres."},
 {q:"Na Revolução de 1932, a Guarda Civil contava com:",a:["130 guardas.","273 homens.","1.330 homens.","3.141 guardas.","8.200 homens."],g:3,f:"Aula 11-12: mais voluntários (Cap. Kauffman)."},
 {q:"Quem apresentou o trabalho intitulado 'Polícia Feminina', fundamental para a criação do policiamento feminino?",a:["Dra. Hilda Macedo.","Dra. Nísia Floresta.","Ten. Severino Dias.","Cel. Pina de Figueiredo.","Dra. Carlota Joaquina."],g:0,f:"Aula 13-14: acolhido por unanimidade."},
-{q:"O Corpo de Policiamento Especial Feminino (Decreto 24.548/55) foi instituído junto à:",a:["Guarda Civil de São Paulo.","Força Pública.","Exército.","Guarda Nacional.","Polícia Civil."],g:0,f:"Aula 13-14: primeiro das Américas."},
+{q:"O Corpo de Policiamento Especial Feminino (Decreto 24.548/55) foi instituído junto à:",a:["Guarda Civil de São Paulo.","Força Pública.","Exército.","Guarda Nacional.","Polícia Civil."],g:0,f:"Aula 13-14: pioneiro no Brasil."},
 {q:"No século XXI, a atuação da PMESP em grandes eventos incluiu:",a:["Copa FIFA 2014 e Jogos Olímpicos Rio 2016.","Copa 1950 e Pan 1963.","Olimpíada 1988 e Copa 1994.","Expo 2000 e Pan 2007.","Copa 2010 e Olimpíada 2012."],g:0,f:"Aula 15-16: rumo à polícia comunitária."}
 ]}
 ];
 const gs=document.getElementById('gradeSim');
 SIMS.forEach(s=>{
   const d=document.createElement('div');d.className='aulaCard';
-  d.innerHTML=`<span class="badge">${s.tempo}</span><h3>${s.nome}</h3><p>${s.qs.length} questões · correção com fonte na apostila</p><button class="btn btn-verde" onclick="abrirSim(${s.id})">Começar</button>`;
+  d.innerHTML=`<span class="badge">${s.tempo}</span><h3>${s.nome}</h3><p>${s.qs.length} questões · correção com referência à apostila</p><button class="btn btn-verde" onclick="abrirSim(${s.id})">Começar</button>`;
   gs.appendChild(d);
 });
 let RESP=[];
